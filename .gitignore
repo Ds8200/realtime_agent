@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Runtime output
+logs/
+memory/
+preview/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
